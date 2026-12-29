@@ -1,0 +1,352 @@
+{
+  "catalogVersion": 1,
+  "generatedAt": "2026-12-27",
+  "packs": [
+    {
+      "id": "theme-matcha-garden",
+      "category": "theme",
+      "title": "Matcha & Bambu",
+      "subtitle": "Palet botani teh hijau lembut untuk membaca lama tanpa lelah",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 1,
+      "sizeBytes": 101035,
+      "archivePath": "themes/theme_matcha_garden.zip",
+      "previewPath": "previews/theme_matcha_garden.jpg",
+      "sha256": "b5af8e1184e7d254c0a701affc5683a64cb6c06315d35fa18f9eb9cc98cba731",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "tema",
+        "nyaman-mata"
+      ]
+    },
+    {
+      "id": "theme-midnight-aurora",
+      "category": "theme",
+      "title": "Midnight Velvet & Kuningan",
+      "subtitle": "Mode gelap indigo tenang beraksen kuningan hangat bebas silau",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 1,
+      "sizeBytes": 60816,
+      "archivePath": "themes/theme_midnight_aurora.zip",
+      "previewPath": "previews/theme_midnight_aurora.jpg",
+      "sha256": "337c20bada556ea6fdb9c46e38e1e781e6dc0fd5cf60a81207ffc2151291848e",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "tema",
+        "nyaman-mata"
+      ]
+    },
+    {
+      "id": "icon-watercolor-atelier",
+      "category": "icon",
+      "title": "Cat Air Atelier",
+      "subtitle": "Ikon 3D clay & cat air pastel lembut untuk meja belajar cerah",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 240139,
+      "archivePath": "icons/icon_watercolor_atelier.zip",
+      "previewPath": "previews/icon_watercolor_atelier.png",
+      "sha256": "9f3235cfc9f1f8006e0d2bf9690e3e312b863a882040db6a4711bb2580c5fd53",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "ikon-pack",
+        "3d"
+      ]
+    },
+    {
+      "id": "icon-brass-monolith",
+      "category": "icon",
+      "title": "Kuningan Monolith",
+      "subtitle": "Ikon obsidian & kuningan klasik yang tegas untuk mode gelap",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 417035,
+      "archivePath": "icons/icon_brass_monolith.zip",
+      "previewPath": "previews/icon_brass_monolith.png",
+      "sha256": "849c6bc79b83cd4c5687b4bba3a514f2fa77c5ba8d83654325ef04a93a023af7",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "ikon-pack",
+        "3d"
+      ]
+    },
+    {
+      "id": "sticker-study-studio",
+      "category": "sticker",
+      "title": "Stiker Meja Belajar",
+      "subtitle": "6 stiker die-cut tema belajar, lampu ide, buku & kopi fokus",
+      "audience": "dewasa",
+      "subject": "visual",
+      "itemCount": 6,
+      "sizeBytes": 599509,
+      "archivePath": "stickers/sticker_study_studio.zip",
+      "previewPath": "previews/sticker_study_studio.png",
+      "sha256": "0fc290829501710043c38d1d88843cb2af8e7214d6976d2f89078c088631a2d1",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "stiker",
+        "belajar"
+      ]
+    },
+    {
+      "id": "sticker-kids-rewards",
+      "category": "sticker",
+      "title": "Stiker Bintang Anak",
+      "subtitle": "7 stiker hadiah belajar anak: dino membaca, sempoa, medali pelangi & piala bintang",
+      "audience": "anak",
+      "subject": "visual",
+      "itemCount": 7,
+      "sizeBytes": 614137,
+      "archivePath": "stickers/sticker_kids_rewards.zip",
+      "previewPath": "previews/sticker_kids_rewards.png",
+      "sha256": "977b2546ad38288bd6f8f22bc2a754490852b46039968fcb224c37cb9b2b5898",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "stiker",
+        "anak"
+      ]
+    },
+    {
+      "id": "tape-pastel-washi",
+      "category": "tape",
+      "title": "Washi Tape Pastel & Bintang",
+      "subtitle": "4 pita washi tekstur kertas lembut untuk tempelan catatan & buku anak",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 373529,
+      "archivePath": "tapes/tape_pastel_washi.zip",
+      "previewPath": "previews/tape_pastel_washi.png",
+      "sha256": "e40d437ad9eeb4bbd8630bec1fe5137f2ee2e17abf4ee30cd71275926981a069",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "tape",
+        "washi"
+      ]
+    },
+    {
+      "id": "tape-archival-craft",
+      "category": "tape",
+      "title": "Washi Tape Arsip & Blueprint",
+      "subtitle": "4 pita washi milimeter kraft, penggaris sepia, blueprint cobalt & linen emas",
+      "audience": "dewasa",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 375766,
+      "archivePath": "tapes/tape_archival_craft.zip",
+      "previewPath": "previews/tape_archival_craft.png",
+      "sha256": "47bca3f5ed210ec07914dd7a4483682f83949c117464c32c97ab889aacab3de8",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "tape",
+        "arsip"
+      ]
+    },
+    {
+      "id": "emoji-clay-study",
+      "category": "emoji",
+      "title": "Emoji Clay Fokus & Maskot",
+      "subtitle": "4 emoji 3D clay matte: bintang senyum, burung hantu, rubah baca & target",
+      "audience": "semua",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 323178,
+      "archivePath": "emojis/emoji_clay_study.zip",
+      "previewPath": "previews/emoji_clay_study.png",
+      "sha256": "54a5ee15bff8738ac4f73f13440a2b824b86202dc298252ec0a304171232e9f8",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "emoji",
+        "3d-clay"
+      ]
+    },
+    {
+      "id": "emoji-clay-cheer",
+      "category": "emoji",
+      "title": "Emoji Clay Semangat Anak",
+      "subtitle": "4 emoji 3D clay ceria: jempol semangat, target fokus & beruang menyapa",
+      "audience": "anak",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 300648,
+      "archivePath": "emojis/emoji_clay_cheer.zip",
+      "previewPath": "previews/emoji_clay_cheer.png",
+      "sha256": "d53597efb91ad378ae5db30e28a097d3e56e239276532d75db84949783b36567",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "emoji",
+        "anak"
+      ]
+    },
+    {
+      "id": "gif-study-vibes",
+      "category": "gif",
+      "title": "GIF Fokus & Produktivitas",
+      "subtitle": "4 animasi GIF berulang untuk papan Kanvas: lampu ide, roket, kopi & buku",
+      "audience": "dewasa",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 351852,
+      "archivePath": "gifs/gif_study_vibes.zip",
+      "previewPath": "previews/gif_study_vibes.gif",
+      "sha256": "db8972b5cb21459a3f900c5b2e9d1bf80b6636a96531564b734a5854b0ebb7e1",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "gif",
+        "animasi"
+      ]
+    },
+    {
+      "id": "gif-kids-celebration",
+      "category": "gif",
+      "title": "GIF Semangat Belajar Anak",
+      "subtitle": "4 animasi GIF lucu anak: jam pasir ajaib, medali pelangi, dino & piala bintang",
+      "audience": "anak",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 331306,
+      "archivePath": "gifs/gif_kids_celebration.zip",
+      "previewPath": "previews/gif_kids_celebration.gif",
+      "sha256": "13cf2026efda1b1c9dcd23d2f287165d5fb7cffcf45aa88cd67eef4051c1ca8a",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "gif",
+        "anak"
+      ]
+    },
+    {
+      "id": "anim-sticker-focus",
+      "category": "animated_sticker",
+      "title": "Stiker Animasi Fokus",
+      "subtitle": "4 stiker animasi transparan bergerak langsung di atas catatan Kanvas",
+      "audience": "dewasa",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 388924,
+      "archivePath": "animated-stickers/anim_sticker_focus.zip",
+      "previewPath": "previews/anim_sticker_focus.gif",
+      "sha256": "e09799941515a9c44e17aab659bf5fb34f6b3efc446d1d1c6eb4266c2dee8b0d",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "stiker-animasi",
+        "fokus"
+      ]
+    },
+    {
+      "id": "anim-sticker-kids",
+      "category": "animated_sticker",
+      "title": "Stiker Animasi Anak Ceria",
+      "subtitle": "4 stiker animasi lucu untuk memberi hadiah & semangat anak di Kanvas",
+      "audience": "anak",
+      "subject": "visual",
+      "itemCount": 4,
+      "sizeBytes": 318033,
+      "archivePath": "animated-stickers/anim_sticker_kids.zip",
+      "previewPath": "previews/anim_sticker_kids.gif",
+      "sha256": "5a79d1ed1dfae7f58fdbedd10f784ecc197f317f09d95d8cebcfdb088aed485d",
+      "version": 1,
+      "tags": [
+        "nano-banana",
+        "stiker-animasi",
+        "anak"
+      ]
+    },
+    {
+      "id": "template-belajar-bahasa",
+      "category": "template",
+      "title": "Template Belajar Bahasa (Dewasa & Anak)",
+      "subtitle": "Kosakata 5 bahasa, dialog harian dewasa, kartu kata bergambar & alfabet anak",
+      "audience": "semua",
+      "subject": "bahasa",
+      "itemCount": 4,
+      "sizeBytes": 2326,
+      "archivePath": "templates/template_belajar_bahasa.zip",
+      "previewPath": "previews/sticker_study_studio.png",
+      "sha256": "f82782ec8ba2c41d258526f255a46b0f5a707c25eb291d3c0433c2b9a01552c4",
+      "version": 1,
+      "tags": [
+        "template",
+        "dewasa",
+        "anak",
+        "bahasa"
+      ]
+    },
+    {
+      "id": "template-matematika",
+      "category": "template",
+      "title": "Template Latihan Matematika (Dewasa & Anak)",
+      "subtitle": "Lembar aljabar/kalkulus CAS dewasa + soal berhitung & pecahan seru anak",
+      "audience": "semua",
+      "subject": "matematika",
+      "itemCount": 4,
+      "sizeBytes": 1875,
+      "archivePath": "templates/template_matematika.zip",
+      "previewPath": "previews/sticker_kids_rewards.png",
+      "sha256": "31a56cb4cb293c760763a884f5c39fb80d6ef1fa0ad81882c8874ff911c09cdf",
+      "version": 1,
+      "tags": [
+        "template",
+        "dewasa",
+        "anak",
+        "matematika"
+      ]
+    },
+    {
+      "id": "template-latihan-menulis",
+      "category": "template",
+      "title": "Template Latihan Menulis (Dewasa & Anak)",
+      "subtitle": "Esai terstruktur & latihan huruf Jepang/Korea dewasa + menebalkan huruf/angka anak",
+      "audience": "semua",
+      "subject": "menulis",
+      "itemCount": 4,
+      "sizeBytes": 1842,
+      "archivePath": "templates/template_latihan_menulis.zip",
+      "previewPath": "previews/icon_watercolor_atelier.png",
+      "sha256": "5cdff3ba11246383371a5c07f3b71823405e2ab75134bc7c4ac763c29c98f820",
+      "version": 1,
+      "tags": [
+        "template",
+        "dewasa",
+        "anak",
+        "menulis"
+      ]
+    },
+    {
+      "id": "template-membaca",
+      "category": "template",
+      "title": "Template Latihan Membaca (Dewasa & Anak)",
+      "subtitle": "Metode membaca kritis SQ3R dewasa + cerita fabel suku kata & pemahaman anak",
+      "audience": "semua",
+      "subject": "membaca",
+      "itemCount": 4,
+      "sizeBytes": 1766,
+      "archivePath": "templates/template_membaca.zip",
+      "previewPath": "previews/emoji_clay_study.png",
+      "sha256": "5a38c32399089e78d9fe1fa774a90fcb96bcc0c93636680d67e20036351e0b60",
+      "version": 1,
+      "tags": [
+        "template",
+        "dewasa",
+        "anak",
+        "membaca"
+      ]
+    }
+  ]
+}
